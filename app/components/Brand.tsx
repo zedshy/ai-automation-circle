@@ -36,9 +36,9 @@ export function Brand() {
         />
         <defs>
           <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
-            <stop offset="0%" stopColor="#f43f5e" />
-            <stop offset="50%" stopColor="#c026d3" />
-            <stop offset="100%" stopColor="#0ea5e9" />
+            <stop offset="0%" stopColor="#3b82f6" />
+            <stop offset="50%" stopColor="#60a5fa" />
+            <stop offset="100%" stopColor="#93c5fd" />
           </linearGradient>
         </defs>
       </svg>

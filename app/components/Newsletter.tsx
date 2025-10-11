@@ -50,7 +50,7 @@ export function Newsletter() {
                   <Mail className="h-8 w-8 text-white" aria-hidden="true" />
                 </div>
                 <div className="absolute -right-1 -top-1">
-                  <Sparkles className="h-6 w-6 fill-yellow-400 text-yellow-400" />
+                  <Sparkles className="h-6 w-6 fill-blue-400 text-blue-400" />
                 </div>
               </div>
             </div>

@@ -33,7 +33,7 @@ export function Instructors() {
                     <div className="flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-primary via-accent to-chart-3 text-3xl font-bold text-white shadow-lg">
                       {instructor.initials}
                     </div>
-                    <div className="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 shadow-lg">
+                    <div className="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-blue-400 to-blue-500 shadow-lg">
                       <Star className="h-4 w-4 fill-white text-white" />
                     </div>
                   </div>
